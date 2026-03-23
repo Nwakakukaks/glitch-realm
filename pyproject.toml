@@ -1,0 +1,16 @@
+[project]
+name = "glitch-realm"
+version = "0.1.0"
+description = "Digital glitch/abstract VJ effect plugin for Daydream Scope"
+license = "MIT"
+requires-python = ">=3.12"
+
+[project.entry-points."scope"]
+glitch_realm = "glitch_realm"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/glitch_realm"]
